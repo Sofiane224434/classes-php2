@@ -1,0 +1,9 @@
+{
+    "name": "hp/mini_projet_11",
+    "autoload": {
+        "psr-4": {
+            "MonApp\\": "src/"
+        }
+    },
+    "require": {}
+}
